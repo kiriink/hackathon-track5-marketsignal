@@ -7,7 +7,7 @@ from core.database import init_db, guardar_revision, obtener_revisiones
 
 # Inicializar Base de Datos SQLite
 init_db()
-
+#prueba
 st.set_page_config(page_title="MarketSignal Guardian | Track 5", layout="wide", page_icon="⚡")
 
 # Estilos CSS - Fin-AI Terminal Dark
